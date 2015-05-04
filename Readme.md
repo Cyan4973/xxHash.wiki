@@ -94,5 +94,6 @@ The reference system uses a Core i5-3340M @2.7GHz
 | XXH32      |  6.8 GB/s        |  6.0 GB/s        |
 
 Beyond the C reference version,
-xxHash is also available on multiple programming languages,
-which are [listed here](https://code.google.com/p/xxhash/)
+xxHash is also available on many programming languages,
+thanks to great contributors.
+They are [listed here](https://code.google.com/p/xxhash/).
