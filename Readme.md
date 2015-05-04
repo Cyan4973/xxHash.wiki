@@ -26,41 +26,6 @@ Benchmarks
 The benchmark uses SMHasher speed test, compiled with Visual 2010 on a Windows Seven 32-bits box.
 The reference system uses a Core 2 Duo @3GHz
 
-<table>
-  <tr>
-    <th>Name</th><th>Speed</th><th>Q.Score</th><th>Author</th>
-  </tr>
-  <tr>
-    <th>xxHash</th><th>5.4 GB/s</th><th>10</th><th>Y.C.</th>
-  </tr>
-  <tr>
-    <th>MumurHash 3a</th><th>2.7 GB/s</th><th>10</th><th>Austin Appleby</th>
-  </tr>
-  <tr>
-    <th>SBox</th><th>1.4 GB/s</th><th>9</th><th>Bret Mulvey</th>
-  </tr>
-  <tr>
-    <th>Lookup3</th><th>1.2 GB/s</th><th>9</th><th>Bob Jenkins</th>
-  </tr>
-  <tr>
-    <th>CityHash64</th><th>1.05 GB/s</th><th>10</th><th>Pike & Alakuijala</th>
-  </tr>
-  <tr>
-    <th>FNV</th><th>0.55 GB/s</th><th>5</th><th>Fowler, Noll, Vo</th>
-  </tr>
-  <tr>
-    <th>CRC32</th><th>0.43 GB/s</th><th>9</th><th></th>
-  </tr>
-  <tr>
-    <th>SipHash</th><th>0.34 GB/s</th><th>10</th><th>Jean-Philippe Aumasson</th>
-  </tr>
-  <tr>
-    <th>MD5-32</th><th>0.33 GB/s</th><th>10</th><th>Ronald L. Rivest</th>
-  </tr>
-  <tr>
-    <th>SHA1-32</th><th>0.28 GB/s</th><th>10</th><th></th>
-  </tr>
-</table>
 
 | Name          |   Speed  | Quality | Author           |
 |---------------|----------|:-------:|------------------|
