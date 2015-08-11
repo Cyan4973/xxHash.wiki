@@ -40,7 +40,6 @@ The reference system uses a Core 2 Duo @3GHz
 | SHA1-32       | 0.28 GB/s|   10    |                  |
 
 
-
 Q.Score is a measure of quality of the hash function.
 It depends on successfully passing SMHasher test set.
 10 is a perfect score.
@@ -57,6 +56,15 @@ The reference system uses a Core i5-3340M @2.7GHz
 |------------|------------------|------------------|
 | XXH64      | 13.8 GB/s        |  1.9 GB/s        |
 | XXH32      |  6.8 GB/s        |  6.0 GB/s        |
+
+
+### License
+
+The library files `xxhash.c` and `xxhash.h` is BSD licensed.
+The utility `xxhsum` is GPL licensed.
+
+
+### Other languages
 
 Beyond the C reference version,
 xxHash is also available on many programming languages,
