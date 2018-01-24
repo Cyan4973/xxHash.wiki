@@ -208,7 +208,7 @@ For each {lane, accumulator}, the update process is called a _round_, and applie
     round(accN,laneN):
     accN = accN + (laneN * PRIME64_2);
     accN = accN <<< 31;
-    accN = accN * PRIME64_1;
+    return accN * PRIME64_1;
 
 This shuffles the bits so that any bit from input _lane_ impacts several bits in output _accumulator_. All operations are performed modulo 2^64.
 
@@ -224,7 +224,7 @@ Note that accumulator convergence is more complex than 32-bit variant, and requi
     mergeAccumulator(acc,accN):
     acc  = acc xor round(0, accN);
     acc  = acc * PRIME64_1
-    acc  = acc + PRIME64_4;
+    return acc + PRIME64_4;
 
 which is then used in the convergence formula :
 
