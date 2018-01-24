@@ -291,11 +291,11 @@ Performance considerations
 
 The xxHash algorithms are simple and compact to implement. They provide a system independent "fingerprint" or digest of a message of arbitrary length. 
 
-Input can be streamed and processed in multiple steps. In such case, an internal buffer is needed to ensure data is presented to the algorithm in full stripes.
+The algorithm allows input to be streamed and processed in multiple steps. In such case, an internal buffer is needed to ensure data is presented to the algorithm in full stripes.
 
-On 64-bit machines, the 64-bit variant `XXH64` is generally faster to compute, so it is a recommended variant, even when only 32-bit are needed.
+On 64-bit systems, the 64-bit variant `XXH64` is generally faster to compute, so it is a recommended variant, even when only 32-bit are needed.
 
-On 32-bit machines though, the positions are reversed : while `XXH32` speed remain stable, `XXH64` performance plummets, due to its heavy usage of 64-bit arithmetic. `XXH32` becomes a preferred variant.
+On 32-bit systems though, positions are reversed : `XXH64` performance is reduced, due to its usage of 64-bit arithmetic. `XXH32` becomes a faster variant.
 
 
 Reference Implementation
