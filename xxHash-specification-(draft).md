@@ -22,10 +22,10 @@ Distribution of this document is unlimited.
 Table of Contents
 ---------------------
 - [Introduction](#introduction)
-- [XXH32 algorithm description](#XXH32)
-- [XXH64 algorithm description](#XXH64)
-- [Performance considerations](#performance)
-- [Reference Implementation](#reference)
+- [XXH32 algorithm description](#xxh32-algorithm-description)
+- [XXH64 algorithm description](#xxh64-algorithm-description)
+- [Performance considerations](#performance-considerations)
+- [Reference Implementation](#reference-implementation)
 
 
 Introduction
