@@ -249,7 +249,7 @@ The final stage will digest them according to following pseudo-code :
         lane = read_64bit_little_endian(input_ptr);
         acc = acc xor round(0, lane);
         acc = (acc <<< 27) * PRIME64_1;
-        acc = acc + PRIME64_5;
+        acc = acc + PRIME64_4;
         input_ptr += 8; remainingLength -= 8;
     }
 
