@@ -10,7 +10,7 @@ __Bandwidth on x86 with various data size of len 2^N__ (32-bit friendliness)
 ![H_bandwidth_x86 (1)](https://user-images.githubusercontent.com/750081/62815374-85ce2680-bb18-11e9-8fc4-4cd06a32935d.png)
 
 
-Following benchmarks concentrate on small data : 
+## Benchmarks concentrating on small data : 
 
 __Throughput on small data of fixed length N__
 Throughput tests try to generate as many hashes as possible. This is the easiest methodology for benchmark measurements, but mostly representative of "batch mode" scenarios.
