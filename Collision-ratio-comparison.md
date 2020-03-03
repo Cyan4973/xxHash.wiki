@@ -1,0 +1,80 @@
+## Collision study
+
+The tool provided in `tests/collisions` is able to directly probe the collision efficiency of 64-bit hashes, by generating a massive amount of hashes, it then counts the number of collisions produced. The test requires a large amount of RAM, and can last a while. 
+
+The generated input patterns are relatively close to each others (low hamming distances), with only a few bits of difference. This use case is expected to be challenging to low quality hashes.
+
+The test result indicates the nb of collisions expected for the amount of hashes. The tested hashes does not have to generate a strictly identical nb of collisions. Being in the vicinity is good enough.
+
+#### Testing 64-bit hashes on large inputs : 
+
+An input of 255 bytes is presumed to always trigger the "long" mode for hashes algorithms featuring multiple modes depending on input length.
+
+| Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
+| --- | --- | --- | --- | --- | --- |
+| __XXH3__ | 255 | 100 Gi | 312.5 | 326 |  |
+| __XXH64__ | 255 | 100 Gi | 312.5 | 294 |  |
+| __XXH128__ low 64-bit | 512 | 100 Gi | 312.5 | 321 |  |
+| __XXH128__ high 64-bit | 512 | 100 Gi | 312.5 | 325 |  |
+| mmh64a | 255 | 100 Gi | 312.5 | 310 |  |
+| city64 | 255 | 100 Gi | 312.5 | 303 |  |
+| t1ha2 | 255 | 100 Gi | 312.5 | _761_ | a bit too large, loses ~1bit of distribution |
+| mumv2 | 255 | 100 Gi | 312.5 | _1229_ | a bit too large, loses ~2bits of distribution |
+| wyhash | 255 | 100 Gi | 312.5 | _1202_ | a bit too large, loses ~2bits of distribution |
+| fnv64 | 255 | 100 Gi | 312.5 | 303 | _very_ long test : 23h30, compared with 3h20 for `XXH3` |
+| blake2b low 64-bit | 255 | 100 Gi | 312.5 | 296 | _very_ long test : 48h ! |
+| md5 low 64-bit | 255 | 100 Gi | 312.5 | 301 | _very_ long test : 58h ! |
+
+`t1ha2` and `mumv2` both feature a collision rate which is not ideal. `t1ha2`'s distribution is closer to 63-bit, and `mumv2` is closer to 62-bit. Note though that it's not "horrible", both can be considered "reasonable" for most practical usages. 
+`wyhash` being an unofficial variation of `mumv2` , it unsurprisingly inherits the same distribution issues.
+
+
+#### Testing 64-bit non-portable hashes : 
+
+`AES` hashes are based on Intel's AES instruction extension, introduced alongside SSE4.2. They don't run on a different platform.
+
+| Algorithm | Type | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
+| --- | --- | --- | --- | --- | ---:| --- |
+| meowhash low 64-bit | AES | 256 | 100 Gi | 312.5 | _18200_ | pretty bad |
+| aquahash low 64-bit | AES | 256 | 100 Gi | 312.5 | _3488136_ | unusable |
+
+`AES` implying cryptographic quality, one would logically expect that it's also good enough for dispersion and randomness. This assumption appears incorrect: `AES` based hashes feature surprisingly bad collision properties.
+
+The collision ratio is too high to recommend using these algorithms as checksums.
+
+
+#### Testing 64-bit hashes on small inputs : 
+
+The test on input 8 bytes => 8 bytes output can check if there is some "space reduction" happening at this length. If there is no space reduction, then the transformation is a perfect bijection, which guarantees no collisions for 2 different inputs.
+
+| Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
+| --- | --- | --- | --- | --- | --- |
+| __XXH3__ | 8 | 100 Gi | 312.5 | __0__ | `XXH3` is bijective for `len==8`. It guarantees no collision. |
+| __XXH64__ | 8 | 100 Gi | 312.5 | __0__ | `XXH64` is also bijective for `len==8` |
+| mmh64a | 8 | 100 Gi | 312.5 | __0__ | bijective |
+| city64 | 8 | 100 Gi | 312.5 | 278 |  |
+| t1ha2 | 8 | 100 Gi | 312.5 | _607_ | a bit too large, loses ~1bit of distribution |
+| mumv2 | 8 | 100 Gi | 312.5 | _544_ | a bit too large, loses ~1bit of distribution |
+| wyhash | 8 | 100 Gi | 312.5 | _583_ | a bit too large, loses ~1bit of distribution |
+| fnv64 | 8 | 100 Gi | 312.5 | 26 |  |
+
+
+#### Testing 128-bit hashes : 
+
+The only acceptable score for these tests is always `0`. If the hash algorithm offers 128-bit of dispersion, the probability for a single collision to show up is smaller than winning the national lottery twice in a row. 
+In contrast with the 64-bit tests, due to resource limitation, the test does not provide a precise `128-bit` collision estimation. It merely eliminates hashes with < 80-bit of effective distribution.
+
+| Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
+| --- | --- | --- | --- | --- | --- |
+| __XXH128__ | 256 | 100 Gi | 0.0 | 0 |  |
+| cityhash128 | 256 | 100 Gi | 0.0 | 0 |  |
+| t1ha2 128-bit | 256 | 100 Gi | 0.0 | _14_ | distribution equivalent to ~70 bits |
+
+__Tests on small input lengths__
+
+| Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
+| --- | --- | --- | --- | --- | --- |
+| __XXH128__ | 16 | 25 Gi | 0.0 | 0 | range 9-16 |
+| __XXH128__ | 32 | 25 Gi | 0.0 | 0 | range 17-128 |
+| __XXH128__ | 100 | 13 Gi | 0.0 | 0 | range 17-128 |
+| __XXH128__ | 200 | 13 Gi | 0.0 | 0 | range 129-240 |
