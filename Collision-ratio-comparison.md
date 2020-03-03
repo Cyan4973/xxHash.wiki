@@ -18,12 +18,12 @@ An input of 255 bytes is presumed to always trigger the "long" mode for hashes a
 | __XXH128__ high 64-bit | 512 | 100 Gi | 312.5 | 325 |  |
 | mmh64a | 255 | 100 Gi | 312.5 | 310 |  |
 | city64 | 255 | 100 Gi | 312.5 | 303 |  |
-| t1ha2 | 255 | 100 Gi | 312.5 | _761_ | a bit too large, loses ~1bit of distribution |
-| mumv2 | 255 | 100 Gi | 312.5 | _1229_ | a bit too large, loses ~2bits of distribution |
-| wyhash | 255 | 100 Gi | 312.5 | _1202_ | a bit too large, loses ~2bits of distribution |
 | fnv64 | 255 | 100 Gi | 312.5 | 303 | _very_ long test : 23h30, compared with 3h20 for `XXH3` |
 | blake2b low 64-bit | 255 | 100 Gi | 312.5 | 296 | _very_ long test : 48h ! |
 | md5 low 64-bit | 255 | 100 Gi | 312.5 | 301 | _very_ long test : 58h ! |
+| t1ha2 | 255 | 100 Gi | 312.5 | _761_ | a bit too large, loses ~1bit of distribution |
+| mumv2 | 255 | 100 Gi | 312.5 | _1229_ | a bit too large, loses ~2bits of distribution |
+| wyhash | 255 | 100 Gi | 312.5 | _1202_ | a bit too large, loses ~2bits of distribution |
 
 `t1ha2` and `mumv2` both feature a collision rate which is not ideal. `t1ha2`'s distribution is closer to 63-bit, and `mumv2` is closer to 62-bit. Note though that it's not "horrible", both can be considered "reasonable" for most practical usages. 
 `wyhash` being an unofficial variation of `mumv2` , it unsurprisingly inherits the same distribution issues.
