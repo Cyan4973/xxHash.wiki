@@ -34,7 +34,7 @@ The last part of the table contains hash algorithms with less-than-ideal collisi
 
 | Algorithm | Type | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
 | --- | --- | --- | --- | --- | ---:| --- |
-| meowhash low 64-bit | AES | 256 | 100 Gi | 312.5 | _18200_ | pretty bad |
+| meowhash low 64-bit | AES | 256 | 100 Gi | 312.5 | _18200_ | not good |
 | aquahash low 64-bit | AES | 256 | 100 Gi | 312.5 | _3488136_ | unusable |
 
 `AES` implying cryptographic quality, one would logically expect that it's also good enough for dispersion and randomness. This assumption appears incorrect: `AES` based hashes feature surprisingly bad collision properties.
