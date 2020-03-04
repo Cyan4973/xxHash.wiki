@@ -25,8 +25,7 @@ An input of 255 bytes is presumed to always trigger the "long" mode for hashes a
 | mumv2 | 255 | 100 Gi | 312.5 | _1229_ | a bit too large, loses ~2bits of distribution |
 | wyhash | 255 | 100 Gi | 312.5 | _1202_ | a bit too large, loses ~2bits of distribution |
 
-`t1ha2` and `mumv2` both feature a collision rate which is not ideal. `t1ha2`'s distribution is closer to 63-bit, and `mumv2` is closer to 62-bit. Note though that it's not "horrible", both can be considered "reasonable" for most practical usages. 
-`wyhash` being an unofficial variation of `mumv2` , it unsurprisingly inherits the same distribution issues.
+The last part of the table contains hash algorithms with less-than-ideal collision probabilities. `t1ha2`'s distribution is closer to 63-bit, while `mumv2` and `wyhash` are closer to 62-bit. The inefficiency is not "horrible", these algorithms can still be considered "reasonable" for many practical usages. 
 
 
 #### Testing 64-bit non-portable hashes : 
