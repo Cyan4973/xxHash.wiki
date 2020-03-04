@@ -55,13 +55,12 @@ The test on input 8 bytes => 8 bytes output can check if there is some "space re
 | t1ha2 | 8 | 100 Gi | 312.5 | _607_ | a bit too large, loses ~1bit of distribution |
 | mumv2 | 8 | 100 Gi | 312.5 | _544_ | a bit too large, loses ~1bit of distribution |
 | wyhash | 8 | 100 Gi | 312.5 | _583_ | a bit too large, loses ~1bit of distribution |
-| fnv64 | 8 | 100 Gi | 312.5 | 26 |  |
 
 
 #### Testing 128-bit hashes : 
 
 The only acceptable score for these tests is always `0`. If the hash algorithm offers 128-bit of dispersion, the probability for a single collision to show up is smaller than winning the national lottery twice in a row. 
-In contrast with the 64-bit tests, due to resource limitation, the test does not provide a precise `128-bit` collision estimation. It merely eliminates hashes with < 80-bit of effective distribution.
+In contrast with the 64-bit tests, due to resource limitation, the test does not provide a precise `128-bit` collision estimation. It merely identifies algorithms with < 80-bit of effective distribution.
 
 | Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -73,7 +72,7 @@ __Tests on small input lengths__
 
 | Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
 | --- | --- | --- | --- | --- | --- |
-| __XXH128__ | 16 | 25 Gi | 0.0 | 0 | range 9-16 |
-| __XXH128__ | 32 | 25 Gi | 0.0 | 0 | range 17-128 |
+| __XXH128__ |  16 | 25 Gi | 0.0 | 0 | range 9-16 |
+| __XXH128__ |  32 | 25 Gi | 0.0 | 0 | range 17-128 |
 | __XXH128__ | 100 | 13 Gi | 0.0 | 0 | range 17-128 |
 | __XXH128__ | 200 | 13 Gi | 0.0 | 0 | range 129-240 |
