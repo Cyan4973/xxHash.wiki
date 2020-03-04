@@ -51,7 +51,7 @@ The test on input 8 bytes => 8 bytes output can check if there is some "space re
 | __XXH3__ | 8 | 100 Gi | 312.5 | __0__ | `XXH3` is bijective for `len==8`. It guarantees no collision. |
 | __XXH64__ | 8 | 100 Gi | 312.5 | __0__ | `XXH64` is also bijective for `len==8` |
 | mmh64a | 8 | 100 Gi | 312.5 | __0__ | bijective |
-| city64 | 8 | 100 Gi | 312.5 | 278 |  |
+| city64 | 8 | 100 Gi | 312.5 | 278 | not bijective, but an acceptable collision ratio |
 | t1ha2 | 8 | 100 Gi | 312.5 | _607_ | a bit too large, loses ~1bit of distribution |
 | mumv2 | 8 | 100 Gi | 312.5 | _544_ | a bit too large, loses ~1bit of distribution |
 | wyhash | 8 | 100 Gi | 312.5 | _583_ | a bit too large, loses ~1bit of distribution |
