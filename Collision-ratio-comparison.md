@@ -56,8 +56,14 @@ The test on input 8 bytes => 8 bytes output can check if there is some "space re
 | mumv2 | 8 | 100 Gi | 312.5 | _544_ | a bit too large, loses ~1bit of distribution |
 | wyhash | 8 | 100 Gi | 312.5 | _583_ | a bit too large, loses ~1bit of distribution |
 
+##### Other lengths : 
+| Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
+| --- | --- | --- | --- | --- | --- |
+| __XXH3__ | 16 | 100 Gi | 312.5 | 332 |  |
+| __XXH3__ | 32 | 100 Gi | 312.5 | 287 |  |
 
-#### Testing 128-bit hashes : 
+
+### Testing 128-bit hashes : 
 
 The only acceptable score for these tests is always `0`. If the hash algorithm offers 128-bit of dispersion, the probability for a single collision to show up is smaller than winning the national lottery twice in a row. 
 In contrast with the 64-bit tests, due to resource limitation, the test does not provide a precise `128-bit` collision estimation. It merely identifies algorithms with < 80-bit of effective distribution.
