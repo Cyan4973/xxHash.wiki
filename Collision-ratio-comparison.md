@@ -4,7 +4,7 @@ The tool provided in `tests/collisions` is able to directly probe the collision 
 
 The generated input patterns are relatively close to each others (low hamming distances), with only a few bits of difference. This use case is expected to be challenging to low quality hashes.
 
-The test result indicates the nb of collisions expected for the amount of hashes. The tested hashes does not have to generate a strictly identical nb of collisions. Being in the vicinity is good enough.
+The test result indicates the expected nb of collisions for the amount of generated hash values. The tested hash algorithms do not have to produce a strictly identical nb of collisions. Being in the vicinity is good enough. For example, with 100G 64-bit hashes, the expected average amount of collisions is 312.5, but anything between about 280 and 350 collisions is statistically indistinguishable from expectation, so they are all "good", and can't be ranked solely on this information.
 
 #### Testing 64-bit hashes on large inputs : 
 
