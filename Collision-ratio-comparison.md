@@ -34,12 +34,15 @@ The last part of the table contains hash algorithms with less-than-ideal collisi
 
 | Algorithm | Type | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
 | --- | --- | --- | --- | --- | ---:| --- |
-| meowhash low 64-bit | AES | 256 | 100 Gi | 312.5 | _18200_ | not good |
-| aquahash low 64-bit | AES | 256 | 100 Gi | 312.5 | _3488136_ | unusable |
+| aquahash low64 | AES | 256 | 100 Gi | 312.5 | _3488136_ | unusable |
+| meowhash v0.4 low64 | AES | 256 | 100 Gi | 312.5 | _18200_ | not good |
+| meowhash v0.5 low64 | AES | 255 | 100 Gi | 312.5 | ? | new test, to be completed |
 
 `AES` implying cryptographic quality, one would logically expect that it's also good enough for dispersion and randomness. This assumption appears incorrect: `AES` based hashes feature surprisingly bad collision properties.
 
 The collision ratio is too high to recommend using these algorithms as checksums.
+
+N.B : new tests to be run on an updated version of meowhash (v0.5)
 
 
 #### Testing 64-bit hashes on small inputs : 
