@@ -12,18 +12,18 @@ An input of 255 bytes is presumed to always trigger the "long" mode for hashes a
 
 | Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
 | --- | --- | --- | --- | --- | --- |
-| __XXH3__ | 255 | 100 Gi | 312.5 | 326 |  |
-| __XXH64__ | 255 | 100 Gi | 312.5 | 294 |  |
+| __XXH3__ | 256 | 100 Gi | 312.5 | 326 |  |
+| __XXH64__ | 256 | 100 Gi | 312.5 | 294 |  |
 | __XXH128__ low 64-bit | 512 | 100 Gi | 312.5 | 321 |  |
 | __XXH128__ high 64-bit | 512 | 100 Gi | 312.5 | 325 |  |
-| mmh64a | 255 | 100 Gi | 312.5 | 310 |  |
-| city64 | 255 | 100 Gi | 312.5 | 303 |  |
-| fnv64 | 255 | 100 Gi | 312.5 | 303 | _very_ long test : 23h30, compared with 3h20 for `XXH3` |
-| blake2b low 64-bit | 255 | 100 Gi | 312.5 | 296 | _very_ long test : 48h ! |
-| md5 low 64-bit | 255 | 100 Gi | 312.5 | 301 | _very_ long test : 58h ! |
-| t1ha2 | 255 | 100 Gi | 312.5 | _761_ | a bit too large, loses ~1bit of distribution |
-| mumv2 | 255 | 100 Gi | 312.5 | _1229_ | a bit too large, loses ~2bits of distribution |
-| wyhash | 255 | 100 Gi | 312.5 | _1202_ | a bit too large, loses ~2bits of distribution |
+| mmh64a | 256 | 100 Gi | 312.5 | 310 |  |
+| city64 | 256 | 100 Gi | 312.5 | 303 |  |
+| fnv64 | 256 | 100 Gi | 312.5 | 303 | _very_ long test : 23h30, compared with 3h20 for `XXH3` |
+| blake2b low 64-bit | 256 | 100 Gi | 312.5 | 296 | _very_ long test : 48h ! |
+| md5 low 64-bit | 256 | 100 Gi | 312.5 | 301 | _very_ long test : 58h ! |
+| t1ha2 | 256 | 100 Gi | 312.5 | _761_ | a bit too large, loses ~1bit of distribution |
+| mumv2 | 256 | 100 Gi | 312.5 | _1229_ | a bit too large, loses ~2bits of distribution |
+| wyhash | 256 | 100 Gi | 312.5 | _1202_ | a bit too large, loses ~2bits of distribution |
 
 The last part of the table contains hash algorithms with less-than-ideal collision probabilities. `t1ha2`'s distribution is closer to 63-bit, while `mumv2` and `wyhash` are closer to 62-bit. The inefficiency is not "horrible", these algorithms can still be considered "reasonable" for many practical usages. 
 
@@ -36,7 +36,7 @@ The last part of the table contains hash algorithms with less-than-ideal collisi
 | --- | --- | --- | --- | --- | ---:| --- |
 | aquahash low64 | AES | 256 | 100 Gi | 312.5 | _3488136_ | unusable |
 | meowhash v0.4 low64 | AES | 256 | 100 Gi | 312.5 | _18200_ | not good |
-| meowhash v0.5 low64 | AES | 255 | 100 Gi | 312.5 | ? | new test, to be completed |
+| meowhash v0.5 low64 | AES | 256 | 100 Gi | 312.5 | ? | new test, to be completed |
 
 `AES` implying cryptographic quality, one would logically expect that it's also good enough for dispersion and randomness. This assumption appears incorrect: `AES` based hashes feature surprisingly bad collision properties.
 
