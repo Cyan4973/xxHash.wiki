@@ -41,7 +41,7 @@ The last part of the table contains hash algorithms with less-than-ideal collisi
 
 `AES` implying cryptographic properties, one could believe that it's going to be good enough for simpler properties such as dispersion and randomness. 
 This assumption appears incorrect, and `AES` do not offer any such guarantee "by default".
-The interesting Meowhash example shows that, with proper care, an `AES`-based hash can provide the expected amount of collisions as predicted by the birthday paradox. But such outcome should not be considered "trivial" to achieve, and one would be well inspired to consult an encryption expert to produce a good quality hash using `AES` instructions.
+The interesting Meowhash example shows that, with proper care, an `AES`-based hash _can_ provide the expected amount of collisions as predicted by the birthday paradox. But such outcome should not be considered "trivial" to achieve, and one would be well inspired to consult an encryption expert in order to produce a good quality hash using `AES` instructions.
 
 
 #### Testing 64-bit hashes on small inputs : 
