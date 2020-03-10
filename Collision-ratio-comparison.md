@@ -36,13 +36,11 @@ The last part of the table contains hash algorithms with less-than-ideal collisi
 | --- | --- | --- | --- | --- | ---:| --- |
 | aquahash low64 | AES | 256 | 100 Gi | 312.5 | _3488136_ | unusable |
 | meowhash v0.4 low64 | AES | 256 | 100 Gi | 312.5 | _18200_ | not good |
-| meowhash v0.5 low64 | AES | 256 | 100 Gi | 312.5 | ? | new test, to be completed |
+| meowhash v0.5 low64 | AES | 256 | 100 Gi | 312.5 | 300 | fine |
 
-`AES` implying cryptographic quality, one would logically expect that it's also good enough for dispersion and randomness. This assumption appears incorrect: `AES` based hashes feature surprisingly bad collision properties.
-
-The collision ratio is too high to recommend using these algorithms as checksums.
-
-N.B : new tests to be run on an updated version of meowhash (v0.5)
+`AES` implying cryptographic properties, one could believe that it's going to be good enough for simpler properties such as dispersion and randomness. 
+This assumption appears incorrect, and `AES` do not offer any such guarantee "by default".
+The interesting Meowhash example shows that, with proper care, an `AES`-based hash can provide the expected amount of collisions as predicted by the birthday paradox. But such outcome should not be considered "trivial" to achieve, and one would be well inspired to consult an encryption expert to produce a good quality hash using `AES` instructions.
 
 
 #### Testing 64-bit hashes on small inputs : 
