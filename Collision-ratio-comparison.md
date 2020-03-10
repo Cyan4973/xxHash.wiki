@@ -8,7 +8,7 @@ The test result indicates the expected nb of collisions for the amount of genera
 
 #### Testing 64-bit hashes on large inputs : 
 
-An input of 255 bytes is presumed to always trigger the "long" mode for hashes algorithms featuring multiple modes depending on input length.
+An input of 256 bytes is presumed to always trigger the "long" mode for hashes algorithms featuring multiple modes depending on input length.
 
 | Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
 | --- | --- | --- | --- | --- | --- |
