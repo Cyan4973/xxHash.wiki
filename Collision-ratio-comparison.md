@@ -35,7 +35,7 @@ The last part of the table contains hash algorithms with less-than-ideal collisi
 | Algorithm | Type | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
 | --- | --- | --- | --- | --- | ---:| --- |
 | aquahash low64 | AES | 256 | 100 Gi | 312.5 | _3488136_ | unusable |
-| falkhash low64 | AES | 256 | 100 Gi | 312.5 | _ 18430_ | not good |
+| falkhash low64 | AES | 256 | 100 Gi | 312.5 | _18430_ | not good |
 | meowhash v0.4 low64 | AES | 256 | 100 Gi | 312.5 | _18200_ | not good |
 | meowhash v0.5 low64 | AES | 256 | 100 Gi | 312.5 | 300 | fine |
 
