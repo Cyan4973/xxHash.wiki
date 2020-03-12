@@ -19,7 +19,7 @@ An input of 256 bytes is presumed to always trigger the "long" mode for hash alg
 | mmh64a | 256 | 100 Gi | 312.5 | 310 |  |
 | city64 | 256 | 100 Gi | 312.5 | 303 |  |
 | fnv64 | 256 | 100 Gi | 312.5 | 303 | long test : 23h30, compared with 3h20 for `XXH3` |
-| highwayhash64 | 256 | 100 Gi | 312.5 | 321 | _very_ long test : 35h |
+| highwayhash64 | 256 | 100 Gi | 312.5 | 321 | _very_ long test : 35h ! |
 | blake2b low 64-bit | 256 | 100 Gi | 312.5 | 296 | _very_ long test : 48h ! |
 | md5 low 64-bit | 256 | 100 Gi | 312.5 | 301 | _very_ long test : 58h ! |
 | t1ha2 | 256 | 100 Gi | 312.5 | _761_ | a bit too large, loses ~1bit of distribution |
