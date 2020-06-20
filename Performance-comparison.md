@@ -1,13 +1,13 @@
-## Performance graphs, comparing `XXH3` with other _portable_ non-cryptographic hashes :
+## Hash Algorithms - Performance comparison :
 
 ### Table summary, bandwidth on large data (~100 KB)
 
 Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 
-| Hash Name     | Width | Hash Speed (GB/s) |
-| ---------     | ----- | ----------------- |
+| Hash Name     | Width | Hash Speed (GB/s) | Comment |
+| ---------     | ----- | ----------------- | ---     |
 | XXH3 (AVX2)   |    64 | 60.5 GB/s         |
-| MeowHash (AES)|   128 | 58.2 GB/s         |
+| MeowHash (AES)|   128 | 58.2 GB/s         | Non-portable (x64 + hardware AES)
 | XXH128 (AVX2) |   128 | 55.8 GB/s         |
 | XXH3 (SSE2)   |    64 | 34.7 GB/s         |
 | XXH128 (SSE2) |   128 | 29.6 GB/s         |
