@@ -7,10 +7,10 @@ Note : several of these algorithms are effectively _faster than RAM_. Their full
 
 | Hash Name     | Width | Hash Speed (GB/s) |
 | ---------     | ----- | ----------------- |
-| XXH3 (AVX2)   |    64 | 57.1 GB/s         |
-| MeowHash (AES)|   128 | 56.2 GB/s         |
-| XXH128 (AVX2) |   128 | 54.5 GB/s         |
-| XXH3 (SSE2)   |    64 | 33.9 GB/s         |
+| XXH3 (AVX2)   |    64 | 60.5 GB/s         |
+| MeowHash (AES)|   128 | 58.2 GB/s         |
+| XXH128 (AVX2) |   128 | 55.8 GB/s         |
+| XXH3 (SSE2)   |    64 | 34.7 GB/s         |
 | XXH128 (SSE2) |   128 | 29.6 GB/s         |
 | _RAM sequential read_ | N/A | 28.0 GB/s   |
 | XXH64         |    64 | 18.4 GB/s         |
