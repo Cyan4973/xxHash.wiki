@@ -11,7 +11,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.0
 | XXH128 (AVX2) |   128 | 54.5 GB/s         |
 | XXH3 (SSE2)   |    64 | 33.9 GB/s         |
 | XXH128 (SSE2) |   128 | 29.6 GB/s         |
-| RAM sequential read | N/A | 28.0 GB/s     |
+| _RAM sequential read_ | N/A | 28.0 GB/s   |
 | XXH64         |    64 | 18.4 GB/s         |
 | XXH32         |    32 |  9.2 GB/s         |
 
