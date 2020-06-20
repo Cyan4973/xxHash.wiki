@@ -4,12 +4,12 @@
 
 Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.0
 
-| Hash Name | Hash Speed (GB/s) |
-| --------- | ----------------- |
-| XXH3      | 57.1 GB/s         |
-| XXH128    | 54.5 GB/s         |
-| XXH64     | 18.4 GB/s         |
-| XXH32     |  9.2 GB/s         |
+| Hash Name     | Hash Speed (GB/s) |
+| ---------     | ----------------- |
+| XXH3 (AVX2)   | 58.5 GB/s         |
+| XXH128 (AVX2) | 55.8 GB/s         |
+| XXH64         | 18.4 GB/s         |
+| XXH32         |  9.2 GB/s         |
 
 
 ### Graph : Bandwidth on large data (~100 KB)
