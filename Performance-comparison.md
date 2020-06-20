@@ -8,6 +8,8 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.0
 | ---------     | ----------------- |
 | XXH3 (AVX2)   | 57.1 GB/s         |
 | XXH128 (AVX2) | 54.5 GB/s         |
+| XXH3 (SSE2)   | 33.9 GB/s         |
+| XXH128 (SSE2) | 29.6 GB/s         |
 | XXH64         | 18.4 GB/s         |
 | XXH32         |  9.2 GB/s         |
 
