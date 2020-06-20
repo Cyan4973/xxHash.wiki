@@ -15,7 +15,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | XXH64         |    64 | 18.4 GB/s         |
 | XXH32         |    32 |  9.2 GB/s         |
 
-_Note_ : several of these algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hash data segments already in cache.
+_Note_ : several of these algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
 
 ### Graph : Bandwidth on large data (~100 KB)
 ![H_bandwidth_bargraph](https://user-images.githubusercontent.com/750081/61976096-b3a35f00-af9f-11e9-8229-e0afc506c6ec.png)
