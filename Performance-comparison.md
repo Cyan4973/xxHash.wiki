@@ -1,5 +1,17 @@
 ## Performance graphs, comparing `XXH3` with other _portable_ non-cryptographic hashes :
 
+__Table summary, large data (~100 KB)__
+
+Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.0
+
+| Hash Name | Hash Speed (GB/s) |
+| --------- | ----------------- |
+| XXH3      | 57.1 GB/s         |
+| XXH128    | 54.5 GB/s         |
+| XXH64     | 18.4 GB/s         |
+| XXH32     |  9.2 GB/s         |
+
+
 __Bandwidth on large data (~100 KB)__
 ![H_bandwidth_bargraph](https://user-images.githubusercontent.com/750081/61976096-b3a35f00-af9f-11e9-8229-e0afc506c6ec.png)
 
