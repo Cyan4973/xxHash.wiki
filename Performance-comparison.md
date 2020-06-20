@@ -3,6 +3,7 @@
 ### Table summary, bandwidth on large data (~100 KB)
 
 Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.0
+Note : several of these algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hash data segments already in cache.
 
 | Hash Name     | Width | Hash Speed (GB/s) |
 | ---------     | ----- | ----------------- |
