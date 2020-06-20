@@ -1,6 +1,6 @@
 ## Performance graphs, comparing `XXH3` with other _portable_ non-cryptographic hashes :
 
-__Table summary, large data (~100 KB)__
+### Table summary, bandwidth on large data (~100 KB)
 
 Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.0
 
@@ -12,13 +12,13 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.0
 | XXH32     |  9.2 GB/s         |
 
 
-__Bandwidth on large data (~100 KB)__
+### Graph : Bandwidth on large data (~100 KB)
 ![H_bandwidth_bargraph](https://user-images.githubusercontent.com/750081/61976096-b3a35f00-af9f-11e9-8229-e0afc506c6ec.png)
 
-__Bandwidth on x64 with various data size of len 2^N__
+### Bandwidth on x64 with various data size of len 2^N
 ![H_bandwidth_x64](https://user-images.githubusercontent.com/750081/62815356-53bcc480-bb18-11e9-8bb5-699d4972fcb6.png)
 
-__Bandwidth on x86 with various data size of len 2^N__ (32-bit friendliness)
+### Bandwidth on x86 with various data size of len 2^N (32-bit friendliness)
 ![H_bandwidth_x86 (1)](https://user-images.githubusercontent.com/750081/62815374-85ce2680-bb18-11e9-8fc4-4cd06a32935d.png)
 
 
