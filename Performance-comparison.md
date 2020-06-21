@@ -12,6 +12,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | City64        |    64 | 22.0 GB/s         |  76.6 |
 | T1ha2         |    64 | 22.0 GB/s         |  99.0 | Slightly worse [collision ratio]
 | City128       |   128 | 21.7 GB/s         |  57.7 |
+| FarmHash      |    64 | 21.3 GB/s         |  71.9 | Results vary depending on instruction set
 | XXH64         |    64 | 19.4 GB/s         |  71.0 |
 | SpookyHash    |    64 | 19.3 GB/s         |  53.2 |
 | Mum           |    64 | 18.0 GB/s         |  67.0 | Slightly worse [collision ratio]
