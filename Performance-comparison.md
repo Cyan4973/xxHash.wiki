@@ -26,7 +26,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | FNV64         |    64 |  1.2 GB/s         |  62.7 |
 | Blake2        |   128 |  1.1 GB/s         |   5.1 |
 
-_Note_ : several of these algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
+_Note_ : several algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
 
 _Note 2_ : Small data velocity is a rough average of algorithm's efficiency for small data. For more accurate information, please refer to graphs in second part below.
 
