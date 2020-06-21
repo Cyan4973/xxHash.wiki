@@ -6,10 +6,6 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ----- | --- |
-| XXH3 (AVX2)   |    64 | 60.5 GB/s         | 133.1 |
-| MeowHash (AES)|   128 | 58.2 GB/s         |  52.5 | Requires x64 + hardware AES
-| XXH128 (AVX2) |   128 | 55.8 GB/s         | 118.1 |
-| CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL instruction set
 | XXH3 (SSE2)   |    64 | 34.7 GB/s         | 133.1 |
 | XXH128 (SSE2) |   128 | 29.6 GB/s         | 118.1 |
 | _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A |
@@ -19,16 +15,28 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | XXH64         |    64 | 19.4 GB/s         |  71.0 |
 | SpookyHash    |    64 | 19.3 GB/s         |  53.2 |
 | Mum           |    64 | 18.0 GB/s         |  67.0 |
-| CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
 | XXH32         |    32 |  9.7 GB/s         |  71.9 |
 | Murmur3       |    32 |  9.4 GB/s         |  57.7 |
 | City32        |    32 |  9.1 GB/s         |  66.0 |
 | FNV64         |    64 |  1.2 GB/s         |  62.7 |
 | Blake2        |   128 |  1.1 GB/s         |   5.1 |
 
-_Note_ : several algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
+_Note_ : Small data velocity is a rough average of algorithm's efficiency for small data. For more accurate information, please refer to graphs in second part below.
 
-_Note 2_ : Small data velocity is a rough average of algorithm's efficiency for small data. For more accurate information, please refer to graphs in second part below.
+The following algorithms run on modern x64 cpus, but are either not portable, or their performance depend on the presence of a non-guaranteed instruction set (only `SSE2` is guaranteed on `x64`).
+
+| Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
+| ---------     | ----- | ----------------- | ----- | --- |
+| XXH3 (AVX2)   |    64 | 60.5 GB/s         | 133.1 | AVX2 support (optional)
+| MeowHash (AES)|   128 | 58.2 GB/s         |  52.5 | Requires x64 + hardware AES (not portable)
+| XXH128 (AVX2) |   128 | 55.8 GB/s         | 118.1 | AVX2 support (optional)
+| CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL intrinsics (not portable)
+| CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
+
+CRC32C can be done in software, but performance is drastically slower.
+
+_Note_ : some algorithms are effectively _faster than system's RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
+
 
 ### Graph : Bandwidth on large data (~100 KB)
 ![H_bandwidth_bargraph](https://user-images.githubusercontent.com/750081/61976096-b3a35f00-af9f-11e9-8229-e0afc506c6ec.png)
