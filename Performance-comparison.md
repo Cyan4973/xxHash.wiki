@@ -17,7 +17,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | SpookyHash    |    64 | 19.3 GB/s         |  53.2 |
 | Mum           |    64 | 18.0 GB/s         |  67.0 | Slightly worse [collision ratio]
 | XXH32         |    32 |  9.7 GB/s         |  71.9 |
-| Murmur3       |    32 |  9.4 GB/s         |  57.7 |
+| Murmur3       |    32 |          |  |
 | City32        |    32 |  9.1 GB/s         |  66.0 |
 | FNV64         |    64 |  1.2 GB/s         |  62.7 |
 | Blake2        |   128 |  1.1 GB/s         |   5.1 |
@@ -40,9 +40,6 @@ CRC32C can be done in software, but performance is drastically slower.
 
 _Note_ : some algorithms are effectively _faster than system's RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
 
-
-### Graph : Bandwidth on large data (~100 KB)
-![H_bandwidth_bargraph](https://user-images.githubusercontent.com/750081/61976096-b3a35f00-af9f-11e9-8229-e0afc506c6ec.png)
 
 ### Bandwidth on x64 with various data size of len 2^N
 ![H_bandwidth_x64](https://user-images.githubusercontent.com/750081/62815356-53bcc480-bb18-11e9-8bb5-699d4972fcb6.png)
