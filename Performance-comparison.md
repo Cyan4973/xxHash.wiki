@@ -52,7 +52,12 @@ Throughput tests try to generate as many hashes as possible. This is classically
 ![H_throughput_fixedS](https://user-images.githubusercontent.com/750081/62815468-8a470f00-bb19-11e9-9da5-f6c9db31a984.png)
 
 #### Throughput on small data of random length [1-N]
-When input size is a random length, it's much harder for the branch predictor to properly select the right path in the algorithm. The impact on performance can be major.
+
+In this more advanced scenario, input length is not longer stable. 
+This situation is generally more common, so the scenario is more likely to be representative of some real use case. However, being a throughput test, it's still targeting batch-mode scenarios, where a lot of hashes must be produced repetitively.
+In the graph below, length is effectively random, read from a generated series of value between 1 and N. This situation is much harder on the branch predictor, which is likely to miss quite a few guesses, occasionally triggering a pipeline flush. Such negative impact can quickly dominate performance for small input. 
+Some algorithm are better design to resist this side-effect.
+
 ![H_throughput_randomS](https://user-images.githubusercontent.com/750081/62815500-ce3a1400-bb19-11e9-8a8a-6365e54960b3.png)
 
 #### Latency on small data of fixed length N
