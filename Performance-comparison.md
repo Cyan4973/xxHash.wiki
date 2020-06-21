@@ -10,16 +10,18 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | XXH128 (SSE2) |   128 | 29.6 GB/s         | 118.1 |
 | _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A |
 | City64        |    64 | 22.0 GB/s         |  76.6 |
-| T1ha2         |    64 | 22.0 GB/s         |  99.0 |
+| T1ha2         |    64 | 22.0 GB/s         |  99.0 | Slightly worse [collision ratio]
 | City128       |   128 | 21.7 GB/s         |  57.7 |
 | XXH64         |    64 | 19.4 GB/s         |  71.0 |
 | SpookyHash    |    64 | 19.3 GB/s         |  53.2 |
-| Mum           |    64 | 18.0 GB/s         |  67.0 |
+| Mum           |    64 | 18.0 GB/s         |  67.0 | Slightly worse [collision ratio]
 | XXH32         |    32 |  9.7 GB/s         |  71.9 |
 | Murmur3       |    32 |  9.4 GB/s         |  57.7 |
 | City32        |    32 |  9.1 GB/s         |  66.0 |
 | FNV64         |    64 |  1.2 GB/s         |  62.7 |
 | Blake2        |   128 |  1.1 GB/s         |   5.1 |
+
+[collision ratio]: https://github.com/Cyan4973/xxHash/wiki/Collision-ratio-comparison#collision-study
 
 _Note_ : Small data velocity is a rough average of algorithm's efficiency for small data. For more accurate information, please refer to graphs in second part below.
 
