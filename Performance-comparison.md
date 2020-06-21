@@ -7,7 +7,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ---     | --- |
 | XXH3 (AVX2)   |    64 | 60.5 GB/s         | 133.1 |
-| MeowHash (AES)|   128 | 58.2 GB/s         |  65.2 | Requires x64 + hardware AES
+| MeowHash (AES)|   128 | 58.2 GB/s         |  52.5 | Requires x64 + hardware AES
 | XXH128 (AVX2) |   128 | 55.8 GB/s         | 118.1 |
 | XXH3 (SSE2)   |    64 | 34.7 GB/s         | 133.1 |
 | XXH128 (SSE2) |   128 | 29.6 GB/s         | 118.1 |
