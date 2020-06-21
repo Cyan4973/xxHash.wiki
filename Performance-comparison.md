@@ -42,11 +42,11 @@ _Note 2_ : Small data velocity is a rough average of algorithm's efficiency for 
 
 ## Benchmarks concentrating on small data : 
 
-In many use cases, the generated hash value can be used to populate a hash table or a bloom filter. In these scenarios, it's frequent that the hash algorithm is just a part of a larger system, such as a database, and it will be requested to hash a _lot_ of rather small objects.
-When hashing small objects, hash properties can vary vastly compared to hashing "large" inputs. Some algorithms, for example, may have a long start or end stages, which become non negligible, if not dominant, for small inputs. The below tests try to capture these characteristics.
+In many use cases, the generated hash value can be used to populate a hash table or a bloom filter. In these scenarios, it's frequent that the hash algorithm is just a part of a larger system, such as a database, and it will be invoked for a _lot_ of rather small objects.
+When hashing small objects, hash properties can vary vastly compared to hashing "large" inputs. Some algorithms, for example, may have a long start or end stages, becoming dominant for small inputs. The below tests try to capture these characteristics.
 
 #### Throughput on small data of fixed length N
-Throughput tests try to generate as many hashes as possible. This is the easiest methodology for benchmark measurements, but is only representative of a "batch mode" scenarios, and even then, requires that all inputs feature exactly the same length.
+Throughput tests try to generate as many hashes as possible. This is classically what is measured, because it's the easiest methodology for benchmark. However, it is only representative of "batch mode" scenarios, and also requires all inputs to feature exactly the same length.
 ![H_throughput_fixedS](https://user-images.githubusercontent.com/750081/62815468-8a470f00-bb19-11e9-9da5-f6c9db31a984.png)
 
 #### Throughput on small data of random length [1-N]
