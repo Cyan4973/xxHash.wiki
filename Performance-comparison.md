@@ -4,18 +4,20 @@
 
 Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 
-| Hash Name     | Width | Hash Speed (GB/s) | Comment |
-| ---------     | ----- | ----------------- | ---     |
-| XXH3 (AVX2)   |    64 | 60.5 GB/s         |
-| MeowHash (AES)|   128 | 58.2 GB/s         | Non-portable (x64 + hardware AES)
-| XXH128 (AVX2) |   128 | 55.8 GB/s         |
-| XXH3 (SSE2)   |    64 | 34.7 GB/s         |
-| XXH128 (SSE2) |   128 | 29.6 GB/s         |
-| _RAM sequential read_ | N/A | 28.0 GB/s   |
-| XXH64         |    64 | 18.4 GB/s         |
-| XXH32         |    32 |  9.2 GB/s         |
+| Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
+| ---------     | ----- | ----------------- | ---     | --- |
+| XXH3 (AVX2)   |    64 | 60.5 GB/s         | 133.1 |
+| MeowHash (AES)|   128 | 58.2 GB/s         |  65.2 | Requires x64 + hardware AES
+| XXH128 (AVX2) |   128 | 55.8 GB/s         | 118.1 |
+| XXH3 (SSE2)   |    64 | 34.7 GB/s         | 133.1 |
+| XXH128 (SSE2) |   128 | 29.6 GB/s         | 118.1 |
+| _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A |
+| XXH64         |    64 | 18.4 GB/s         |  71.0 |
+| XXH32         |    32 |  9.2 GB/s         |  71.9 |
 
 _Note_ : several of these algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
+
+_Note 2_ : Small data velocity is an average of the affinity of the algorithm for small data. For more information, please refer to graphs below.
 
 ### Graph : Bandwidth on large data (~100 KB)
 ![H_bandwidth_bargraph](https://user-images.githubusercontent.com/750081/61976096-b3a35f00-af9f-11e9-8229-e0afc506c6ec.png)
