@@ -12,8 +12,8 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | XXH3 (SSE2)   |    64 | 34.7 GB/s         | 133.1 |
 | XXH128 (SSE2) |   128 | 29.6 GB/s         | 118.1 |
 | _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A |
-| XXH64         |    64 | 18.4 GB/s         |  71.0 |
-| XXH32         |    32 |  9.2 GB/s         |  71.9 |
+| XXH64         |    64 | 19.4 GB/s         |  71.0 |
+| XXH32         |    32 |  9.7 GB/s         |  71.9 |
 
 _Note_ : several of these algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
 
