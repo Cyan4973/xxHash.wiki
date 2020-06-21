@@ -17,7 +17,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 
 _Note_ : several of these algorithms are effectively _faster than RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
 
-_Note 2_ : Small data velocity is an average of the affinity of the algorithm for small data. For more information, please refer to graphs below.
+_Note 2_ : Small data velocity is a rough average of algorithm's efficiency for small data. For more accurate information, please refer to graphs in second part below.
 
 ### Graph : Bandwidth on large data (~100 KB)
 ![H_bandwidth_bargraph](https://user-images.githubusercontent.com/750081/61976096-b3a35f00-af9f-11e9-8229-e0afc506c6ec.png)
