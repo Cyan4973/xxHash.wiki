@@ -46,7 +46,7 @@ _Note_ : some algorithms are effectively _faster than system's RAM_. Their full 
 ### Bandwidth on x64 with various data size of len 2^N
 ![H_bandwidth_x64](https://user-images.githubusercontent.com/750081/62815356-53bcc480-bb18-11e9-8bb5-699d4972fcb6.png)
 
-It's interesting that the different categories of caches are clearly visible in the graph. This cpu has an L1 cache of 32 KB, L2 cache of 256 KB, and L3 cache of 12 MB. Performance of the `AVX2` variant plummets on breaking each of these thresholds.
+It's interesting to note that the layers of caches are clearly visible in the graph. The host cpu has an L1 cache of 32 KB, L2 cache of 256 KB, and L3 cache of 12 MB. Performance of the `AVX2` variant visibly plummets on passing each of these thresholds.
 
 ### Bandwidth on x86 with various data size of len 2^N (32-bit friendliness)
 
