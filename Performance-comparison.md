@@ -6,17 +6,17 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ----- | --- |
-| XXH3 (SSE2)   |    64 | 34.7 GB/s         | 133.1 |
-| XXH128 (SSE2) |   128 | 29.6 GB/s         | 118.1 |
+| __XXH3__ (SSE2) |  64 | 34.7 GB/s         | 133.1 |
+| __XXH128__ (SSE2) | 128 | 29.6 GB/s       | 118.1 |
 | _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A |
 | City64        |    64 | 22.0 GB/s         |  76.6 |
 | T1ha2         |    64 | 22.0 GB/s         |  99.0 | Slightly worse [collision ratio]
 | City128       |   128 | 21.7 GB/s         |  57.7 |
 | FarmHash      |    64 | 21.3 GB/s         |  71.9 | Results vary depending on instruction set
-| XXH64         |    64 | 19.4 GB/s         |  71.0 |
+| __XXH64__     |    64 | 19.4 GB/s         |  71.0 |
 | SpookyHash    |    64 | 19.3 GB/s         |  53.2 |
 | Mum           |    64 | 18.0 GB/s         |  67.0 | Slightly worse [collision ratio]
-| XXH32         |    32 |  9.7 GB/s         |  71.9 |
+| __XXH32__     |    32 |  9.7 GB/s         |  71.9 |
 | Murmur3       |    32 |          |  |
 | City32        |    32 |  9.1 GB/s         |  66.0 |
 | FNV64         |    64 |  1.2 GB/s         |  62.7 |
@@ -30,9 +30,9 @@ The following algorithms run on modern x64 cpus, but are either not portable, or
 
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ----- | --- |
-| XXH3 (AVX2)   |    64 | 60.5 GB/s         | 133.1 | AVX2 support (optional)
+| __XXH3__ (AVX2) |  64 | 60.5 GB/s         | 133.1 | AVX2 support (optional)
 | MeowHash (AES)|   128 | 58.2 GB/s         |  52.5 | Requires x64 + hardware AES (not portable)
-| XXH128 (AVX2) |   128 | 55.8 GB/s         | 118.1 | AVX2 support (optional)
+| __XXH128__ (AVX2) | 128 | 55.8 GB/s       | 118.1 | AVX2 support (optional)
 | CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL intrinsics (not portable)
 | CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
 
