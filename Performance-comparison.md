@@ -19,6 +19,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | __XXH32__     |    32 |  9.7 GB/s         |  71.9 |
 | City32        |    32 |  9.1 GB/s         |  66.0 |
 | Murmur3       |    32 |  3.9 GB/s         |  |
+| SipHash       |    64 |  3.0 GB/s         |  |
 | FNV64         |    64 |  1.2 GB/s         |  62.7 |
 | Blake2        |   128 |  1.1 GB/s         |   5.1 |
 
