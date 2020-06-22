@@ -12,7 +12,6 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 | City64        |    64 | 22.0 GB/s         |  76.6 |
 | T1ha2         |    64 | 22.0 GB/s         |  99.0 | Slightly worse [collision ratio]
 | City128       |   128 | 21.7 GB/s         |  57.7 |
-| FarmHash      |    64 | 21.3 GB/s         |  71.9 | Results vary depending on instruction set
 | __XXH64__     |    64 | 19.4 GB/s         |  71.0 |
 | SpookyHash    |    64 | 19.3 GB/s         |  53.2 |
 | Mum           |    64 | 18.0 GB/s         |  67.0 | Slightly worse [collision ratio]
@@ -36,6 +35,7 @@ The following algorithms run on modern x64 cpus, but are either not portable, or
 | MeowHash (AES)|   128 | 58.2 GB/s         |  52.5 | Requires x64 + hardware AES (not portable)
 | __XXH128__ (AVX2) | 128 | 55.8 GB/s       | 118.1 | AVX2 support (optional)
 | CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL intrinsics (not portable)
+| FarmHash      |    64 | 21.3 GB/s         |  71.9 | Results vary depending on instruction set
 | CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
 
 CRC32C can be done in software, but performance becomes drastically slower.
