@@ -36,7 +36,7 @@ The following algorithms run on modern x64 cpus, but are either not portable, or
 | CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL intrinsics (not portable)
 | CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
 
-CRC32C can be done in software, but performance is drastically slower.
+CRC32C can be done in software, but performance becomes drastically slower.
 
 _Note_ : some algorithms are effectively _faster than system's RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
 
