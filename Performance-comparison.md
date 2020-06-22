@@ -52,7 +52,7 @@ It's interesting to note that the layers of caches are clearly visible in the gr
 
 So far, we have looked at 64-bit performance, where 64-bit hashes have an advantage, if only by virtue of ingesting data faster. The situation changes drastically on 32-bit systems, as emulating 64-bit arithmetic on 32-bit instruction set takes a big toll on performance.
 
-The following graph shows how these hash algorithms fare in 32-bit mode. Most of them suffer a large decrease in performance. Only 32-bit hashes maintain their performance. That's a scenario where `XXH32` still shines. But good news is, `XXH3` is also good on 32-bit cpus (even more so if a vector unit is available).
+The following graph shows how these hash algorithms fare in 32-bit mode. Most of them suffer a large decrease in performance. Only 32-bit hashes maintain their performance, like `XXH32`. But good news is, `XXH3` is also good on 32-bit cpus (even more so if a vector unit is available).
 
 ![H_bandwidth_x86 (1)](https://user-images.githubusercontent.com/750081/62815374-85ce2680-bb18-11e9-8fc4-4cd06a32935d.png)
 
