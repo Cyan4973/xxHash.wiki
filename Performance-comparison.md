@@ -46,7 +46,14 @@ _Note_ : some algorithms are effectively _faster than system's RAM_. Their full 
 ### Bandwidth on x64 with various data size of len 2^N
 ![H_bandwidth_x64](https://user-images.githubusercontent.com/750081/62815356-53bcc480-bb18-11e9-8bb5-699d4972fcb6.png)
 
+It's interesting that the different categories of caches are clearly visible in the graph. This cpu has an L1 cache of 32 KB, L2 cache of 256 KB, and L3 cache of 12 MB. Performance of the `AVX2` variant plummets on breaking each of these thresholds.
+
 ### Bandwidth on x86 with various data size of len 2^N (32-bit friendliness)
+
+So far, we have looked at 64-bit performance, where 64-bit hashes have an advantage, if only by virtue of ingesting data faster.
+The situation changes drastically on 32-bit systems, as emulating 64-bit arithmetic on 32-bit instruction set takes a big toll on performance.
+The following graph shows how these hash algorithms fare in 32-bit mode. Most of them suffer from a large decrease in performance. Only 32-bit hashes maintain their performance. That's a scenario where `XXH32` still shines. But good news is, `XXH3` is also good on 32-bit cpus (even more so if a vector unit is available).
+
 ![H_bandwidth_x86 (1)](https://user-images.githubusercontent.com/750081/62815374-85ce2680-bb18-11e9-8fc4-4cd06a32935d.png)
 
 
