@@ -31,7 +31,7 @@ The following algorithms run on modern x64 cpus, but are either not portable, or
 
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ----- | --- |
-| __XXH3__ (AVX2) |  64 | 60.5 GB/s         | 133.1 | AVX2 support (optional)
+| __XXH3__ (AVX2) |  64 | 59.4 GB/s         | 133.1 | AVX2 support (optional)
 | MeowHash (AES)|   128 | 58.2 GB/s         |  52.5 | Requires x64 + hardware AES (not portable)
 | __XXH128__ (AVX2) | 128 | 55.8 GB/s       | 118.1 | AVX2 support (optional)
 | CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL intrinsics (not portable)
