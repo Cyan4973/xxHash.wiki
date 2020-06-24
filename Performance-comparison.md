@@ -38,7 +38,9 @@ The following algorithms run on modern x64 cpus, but are either not portable, or
 | FarmHash      |    64 | 21.3 GB/s         |  71.9 | Results vary depending on instruction set
 | CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
 
-CRC32C can be done in software, but performance becomes drastically slower.
+`CRC32C` can be done in software, but performance becomes drastically slower.
+
+`XXH3` and `XXH128` can also use `AVX512`, but this instruction set is not available on test platform.
 
 _Note_ : some algorithms are effectively _faster than system's RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
 
