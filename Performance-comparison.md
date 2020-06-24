@@ -33,7 +33,7 @@ The following algorithms run on modern x64 cpus, but are either not portable, or
 | ---------     | ----- | ----------------- | ----- | --- |
 | __XXH3__ (AVX2) |  64 | 59.4 GB/s         | 133.1 | AVX2 support (optional)
 | MeowHash (AES)|   128 | 58.2 GB/s         |  52.5 | Requires x64 + hardware AES (not portable)
-| __XXH128__ (AVX2) | 128 | 55.8 GB/s       | 118.1 | AVX2 support (optional)
+| __XXH128__ (AVX2) | 128 | 57.9 GB/s       | 118.1 | AVX2 support (optional)
 | CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL intrinsics (not portable)
 | FarmHash      |    64 | 21.3 GB/s         |  71.9 | Results vary depending on instruction set
 | CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
