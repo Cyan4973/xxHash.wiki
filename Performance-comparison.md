@@ -6,7 +6,7 @@ Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
 
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ----- | --- |
-| __XXH3__ (SSE2) |  64 | 34.7 GB/s         | 133.1 |
+| __XXH3__ (SSE2) |  64 | 31.5 GB/s         | 133.1 |
 | __XXH128__ (SSE2) | 128 | 29.6 GB/s       | 118.1 |
 | _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A |
 | City64        |    64 | 22.0 GB/s         |  76.6 |
