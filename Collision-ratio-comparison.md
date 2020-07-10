@@ -64,6 +64,7 @@ The test on input 8 bytes => 8 bytes output can check if there is some "space re
 | --- | --- | --- | --- | --- | --- |
 | __XXH3__ | 16 | 100 Gi | 312.5 | 332 |  |
 | __XXH3__ | 32 | 100 Gi | 312.5 | 287 |  |
+| __XXH3__ | 1024 | 100 Gi | 312.5 | 300 |  |
 
 
 ### Testing 128-bit hashes : 
