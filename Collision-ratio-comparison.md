@@ -31,7 +31,7 @@ The last part of the table contains hash algorithms with less-than-ideal collisi
 
 #### Testing 64-bit non-portable hashes : 
 
-`AES` hashes are based on Intel's AES instruction extension, introduced alongside SSE4.2. They don't run on a different platform.
+`AES` hashes are based on Intel's `AES-NI` instruction extension, introduced alongside `SSE4.2`. These algorithms can't run on different platforms.
 
 | Algorithm | Type | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
 | --- | --- | --- | --- | --- | ---:| --- |
