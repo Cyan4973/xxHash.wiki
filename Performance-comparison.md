@@ -21,8 +21,9 @@ Speed measured using open source program [`benchHash`](https://github.com/Cyan49
 | Murmur3       |    32 |  3.9 GB/s         |  56.1 |
 | SipHash       |    64 |  3.0 GB/s         |  43.2 |
 | HighwayHash   |    64 |  1.4 GB/s         |   6.0 |
-| FNV64         |    64 |  1.2 GB/s         |  62.7 |
-| Blake2        |   128 |  1.1 GB/s         |   5.1 |
+| FNV64         |    64 |  1.2 GB/s         |  62.7 | Poor avalanche properties
+| Blake2        |   256 |  1.1 GB/s         |   5.1 | Cryptographic
+| MD5           |   128 |  0.6 GB/s         |   7.8 | Cryptographic but broken
 
 [collision ratio]: https://github.com/Cyan4973/xxHash/wiki/Collision-ratio-comparison#collision-study
 
