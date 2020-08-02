@@ -23,6 +23,7 @@ Speed measured using open source program [`benchHash`](https://github.com/Cyan49
 | HighwayHash   |    64 |  1.4 GB/s         |   6.0 |
 | FNV64         |    64 |  1.2 GB/s         |  62.7 | Poor avalanche properties
 | Blake2        |   256 |  1.1 GB/s         |   5.1 | Cryptographic
+| SHA1          |   160 |  0.8 GB/s         |   5.6 | Cryptographic but broken
 | MD5           |   128 |  0.6 GB/s         |   7.8 | Cryptographic but broken
 
 [collision ratio]: https://github.com/Cyan4973/xxHash/wiki/Collision-ratio-comparison#collision-study
