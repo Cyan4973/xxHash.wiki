@@ -2,7 +2,7 @@
 
 ### Table summary, bandwidth on large data (~100 KB)
 
-Platform : Intel i7-9700K, Ubuntu x64 20.04, clang v10.00
+Platform : Intel i7-9700K, Ubuntu x64 20.04, `clang` v10.00, flag `-O3`
 
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ----- | --- |
