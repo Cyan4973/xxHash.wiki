@@ -2,8 +2,8 @@
 
 ### Table summary, bandwidth on large data (~100 KB)
 
-Platform : Intel i7-9700K, Ubuntu x64 20.04, `clang` v10.00, flag `-O3`
-Measured with open source program [`benchHash`](https://github.com/Cyan4973/xxHash/tree/dev/tests/bench).
+Platform : Intel i7-9700K, Ubuntu x64 20.04, `clang` v10.00, compilation flag `-O3` (all others default).
+Speed measured using open source program [`benchHash`](https://github.com/Cyan4973/xxHash/tree/dev/tests/bench).
 
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ----- | --- |
