@@ -28,7 +28,7 @@ Speed measured using open source program [`benchHash`](https://github.com/Cyan49
 
 _Note_ : Small data velocity is a rough average of algorithm's efficiency for small data. For more accurate information, please refer to graphs in second part below.
 
-### Bandwidth on non-portable algorithms or implementations
+### Bandwidth of non-portable algorithms or implementations
 
 The following algorithms run on modern x64 cpus, but are either not portable, or their performance depend on the presence of a non-guaranteed instruction set (note: only `SSE2` is guaranteed on `x64`).
 Benchmark system is identical, but compilation flags are now `-O3 -mavx2`.
