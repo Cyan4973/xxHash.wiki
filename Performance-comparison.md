@@ -1,6 +1,6 @@
 ## Hash Algorithms - Performance comparison :
 
-### Table summary, bandwidth on large data (~100 KB)
+### Bandwidth on large data (~100 KB)
 
 Platform : Intel i7-9700K, Ubuntu x64 20.04, `clang` v10.00, compilation flag `-O3` (all others default).
 Speed measured using open source program [`benchHash`](https://github.com/Cyan4973/xxHash/tree/dev/tests/bench).
@@ -28,7 +28,10 @@ Speed measured using open source program [`benchHash`](https://github.com/Cyan49
 
 _Note_ : Small data velocity is a rough average of algorithm's efficiency for small data. For more accurate information, please refer to graphs in second part below.
 
-The following algorithms run on modern x64 cpus, but are either not portable, or their performance depend on the presence of a non-guaranteed instruction set (only `SSE2` is guaranteed on `x64`).
+### Bandwidth on non-portable algorithms or implementations
+
+The following algorithms run on modern x64 cpus, but are either not portable, or their performance depend on the presence of a non-guaranteed instruction set (note: only `SSE2` is guaranteed on `x64`).
+Benchmark system is identical, but compilation flags are now `-O3 -mavx2`.
 
 | Hash Name     | Width | Large Data Bandwidth (GB/s) | Small Data Velocity | Comment |
 | ---------     | ----- | ----------------- | ----- | --- |
