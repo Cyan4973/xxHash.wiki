@@ -14,7 +14,7 @@ An input of 256 bytes is presumed to always trigger the "long" mode for hash alg
 | --- | --- | --- | --- | --- | --- |
 | __XXH3__ | 256 | 100 Gi | 312.5 | 314 |  |
 | __XXH64__ | 256 | 100 Gi | 312.5 | 294 |  |
-| __XXH128__ low 64-bit | 512 | 100 Gi | 312.5 | 321 |  |
+| __XXH128__ low 64-bit | 256 | 100 Gi | 312.5 | 314 |  |
 | __XXH128__ high 64-bit | 512 | 100 Gi | 312.5 | 325 |  |
 | mmh64a | 256 | 100 Gi | 312.5 | 310 |  |
 | city64 | 256 | 100 Gi | 312.5 | 303 |  |
