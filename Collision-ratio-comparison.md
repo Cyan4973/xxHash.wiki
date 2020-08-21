@@ -86,3 +86,4 @@ __Tests on small input lengths__
 | __XXH128__ |  32 | 25 Gi | 0.0 | 0 | range 17-128 |
 | __XXH128__ | 100 | 13 Gi | 0.0 | 0 | range 17-128 |
 | __XXH128__ | 200 | 13 Gi | 0.0 | 0 | range 129-240 |
+| __XXH128__ | 1024 | 100 Gi | 0.0 | 0 |  |
