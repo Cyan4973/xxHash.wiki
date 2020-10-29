@@ -18,6 +18,7 @@ Speed measured using open source program [`benchHash`](https://github.com/Cyan49
 | Mum           |    64 | 18.0 GB/s         |  67.0 | Slightly worse [collision ratio]
 | __XXH32__     |    32 |  9.7 GB/s         |  71.9 |
 | City32        |    32 |  9.1 GB/s         |  66.0 |
+| SeaHash       |    64 | ~7.2 GB/s         |   ??? | estimated from [a different run](https://github.com/Cyan4973/xxHash/issues/189#issuecomment-477195271)
 | Murmur3       |    32 |  3.9 GB/s         |  56.1 |
 | SipHash       |    64 |  3.0 GB/s         |  43.2 |
 | HighwayHash   |    64 |  1.4 GB/s         |   6.0 |
@@ -25,6 +26,7 @@ Speed measured using open source program [`benchHash`](https://github.com/Cyan49
 | Blake2        |   256 |  1.1 GB/s         |   5.1 | Cryptographic
 | SHA1          |   160 |  0.8 GB/s         |   5.6 | Cryptographic but broken
 | MD5           |   128 |  0.6 GB/s         |   7.8 | Cryptographic but broken
+
 
 [collision ratio]: https://github.com/Cyan4973/xxHash/wiki/Collision-ratio-comparison#collision-study
 
