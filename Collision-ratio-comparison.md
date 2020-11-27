@@ -59,6 +59,7 @@ The test on input 8 bytes => 8 bytes output can check if there is some "space re
 | t1ha2 | 8 | 100 Gi | 312.5 | _607_ | a bit too large, loses ~1bit of distribution |
 | mumv2 | 8 | 100 Gi | 312.5 | _544_ | a bit too large, loses ~1bit of distribution |
 | wyhash | 8 | 100 Gi | 312.5 | _583_ | a bit too large, loses ~1bit of distribution |
+| ahash | 8 | 15 Gi | 7.0 | 966 | pretty bad, loses ~7bit of distribution |
 
 ##### Other lengths : 
 | Algorithm | Input Len | Nb Hashes | Expected | Nb Collisions | Notes |
