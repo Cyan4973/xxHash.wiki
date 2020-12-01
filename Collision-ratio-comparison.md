@@ -38,7 +38,7 @@ The last part of the table contains hash algorithms with less-than-ideal collisi
 | aquahash low64 | AES | 256 | 100 Gi | 312.5 | _3488136_ | unusable |
 | falkhash low64 | AES | 256 | 100 Gi | 312.5 | _18430_ | not good |
 | meowhash v0.4 low64 | AES | 256 | 100 Gi | 312.5 | _18200_ | not good |
-| ahash | AES | 256 | 15 Gi | 7.0 | 14 |  okay (-1 bit dist.) |
+| ahash | AES | 256 | 100 Gi | 312.5 | 758 |  okay (loses -1.5 bit dist.) |
 | meowhash v0.5 low64 | AES | 256 | 100 Gi | 312.5 | 300 | fine |
 
 `AES` implying cryptographic properties, one could believe that it's going to be good enough for simpler properties such as dispersion and randomness. 
