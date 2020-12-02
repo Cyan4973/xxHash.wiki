@@ -58,7 +58,7 @@ The test on input 8 bytes => 8 bytes output can check if there is some "space re
 | city64 | 8 | 100 Gi | 312.5 | 278 | not bijective, but an acceptable collision ratio |
 | t1ha2 | 8 | 100 Gi | 312.5 | _607_ | a bit too large, loses ~1bit of distribution |
 | mumv2 | 8 | 100 Gi | 312.5 | _544_ | a bit too large, loses ~1bit of distribution |
-| wyhash | 8 | 100 Gi | 312.5 | _583_ | a bit too large, loses ~1bit of distribution |
+| wyhash | 8 | 100 Gi | 312.5 | _652_ | a bit too large, loses ~1bit of distribution |
 | ahash | 8 | 30 Gi | 28.1 | _3841_ | pretty bad, loses ~7bit of distribution |
 
 ##### Other lengths : 
