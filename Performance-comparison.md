@@ -21,6 +21,7 @@ Speed measured using open source program [`benchHash`](https://github.com/Cyan49
 | SeaHash       |    64 | ~7.2 GB/s         |   ??? | estimated from [a different run](https://github.com/Cyan4973/xxHash/issues/189#issuecomment-477195271)
 | Murmur3       |    32 |  3.9 GB/s         |  56.1 |
 | SipHash       |    64 |  3.0 GB/s         |  43.2 |
+| Blake3 (SSE2) |   256 |  2.4 GB/s         |   8.1 |
 | HighwayHash   |    64 |  1.4 GB/s         |   6.0 |
 | FNV64         |    64 |  1.2 GB/s         |  62.7 | Poor avalanche properties
 | Blake2        |   256 |  1.1 GB/s         |   5.1 | Cryptographic
@@ -44,9 +45,10 @@ Benchmark system is identical, but compilation flags are now `-O3 -mavx2`.
 | __XXH128__ (AVX2) | 128 | 57.9 GB/s       | 118.1 | AVX2 support (optional)
 | CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL intrinsics (not portable)
 | _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A | For reference
-| ahash         |    64 | 22.5 GB/s         | 107.2 | Hardware AES, results vary depending on instruction set and version
+| ahash (AES)   |    64 | 22.5 GB/s         | 107.2 | Hardware AES, results vary depending on instruction set and version
 | FarmHash      |    64 | 21.3 GB/s         |  71.9 | Results vary depending on instruction set
 | CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
+| Blake3 (AVX2) |   256 |  4.4 GB/s         |   8.1 | AVX2 support (optional)
 
 `CRC32C` can be done in software, but performance becomes drastically slower.
 
