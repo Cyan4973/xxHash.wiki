@@ -9,7 +9,7 @@ Speed measured using open source program [`benchHash`](https://github.com/Cyan49
 | ---------     | ----- | ----------------- | ----- | --- |
 | __XXH3__ (SSE2) |  64 | 31.5 GB/s         | 133.1 |
 | __XXH128__ (SSE2) | 128 | 29.6 GB/s       | 118.1 |
-| _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A |
+| _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A | For reference
 | City64        |    64 | 22.0 GB/s         |  76.6 |
 | T1ha2         |    64 | 22.0 GB/s         |  99.0 | Slightly worse [collision ratio]
 | City128       |   128 | 21.7 GB/s         |  57.7 |
@@ -43,6 +43,7 @@ Benchmark system is identical, but compilation flags are now `-O3 -mavx2`.
 | MeowHash (AES)|   128 | 58.2 GB/s         |  52.5 | Requires x64 + hardware AES (not portable)
 | __XXH128__ (AVX2) | 128 | 57.9 GB/s       | 118.1 | AVX2 support (optional)
 | CLHash        |    64 | 37.1 GB/s         |  58.1 | Requires PCLMUL intrinsics (not portable)
+| _RAM sequential read_ | N/A | 28.0 GB/s   |   N/A | For reference
 | ahash         |    64 | 22.5 GB/s         | 107.2 | Hardware AES, results vary depending on instruction set and version
 | FarmHash      |    64 | 21.3 GB/s         |  71.9 | Results vary depending on instruction set
 | CRC32C (hw)   |    32 | 13.0 GB/s         |  57.9 | Requires SSE4.2
