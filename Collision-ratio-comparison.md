@@ -16,15 +16,15 @@ An input of 256 bytes is presumed to always trigger the "long" mode for hash alg
 | __XXH64__ | 256 | 100 Gi | 312.5 | 294 |  |
 | __XXH128__ low 64-bit | 256 | 100 Gi | 312.5 | 314 |  |
 | __XXH128__ high 64-bit | 512 | 100 Gi | 312.5 | 291 |  |
-| mmh64a | 256 | 100 Gi | 312.5 | 310 |  |
-| city64 | 256 | 100 Gi | 312.5 | 303 |  |
-| fnv64 | 256 | 100 Gi | 312.5 | 303 | long test : 23h30, compared with 3h20 for `XXH3` |
-| highwayhash64 | 256 | 100 Gi | 312.5 | 321 | _very_ long test : 35h ! |
 | blake2b low 64-bit | 256 | 100 Gi | 312.5 | 296 | _very_ long test : 48h ! |
 | md5 low 64-bit | 256 | 100 Gi | 312.5 | 301 | _very_ long test : 58h ! |
+| city64 | 256 | 100 Gi | 312.5 | 303 |  |
+| fnv64 | 256 | 100 Gi | 312.5 | 303 | long test : 23h30, compared with 3h20 for `XXH3` |
+| mmh64a | 256 | 100 Gi | 312.5 | 310 |  |
+| highwayhash64 | 256 | 100 Gi | 312.5 | 321 | _very_ long test : 35h ! |
 | t1ha2 | 256 | 100 Gi | 312.5 | _761_ | a bit too many, loses ~1bit of distribution |
-| mumv2 | 256 | 100 Gi | 312.5 | _1229_ | a bit too many, loses ~2bits of distribution |
 | wyhash | 256 | 100 Gi | 312.5 | _1202_ | a bit too many, loses ~2bits of distribution |
+| mumv2 | 256 | 100 Gi | 312.5 | _1229_ | a bit too many, loses ~2bits of distribution |
 
 The last part of the table contains hash algorithms with less-than-ideal collision probabilities. `t1ha2`'s distribution is closer to 63-bit, while `mumv2` and `wyhash` are closer to 62-bit. The inefficiency is not "horrible", these algorithms can still be considered "reasonable" for many practical usages. 
 
@@ -56,8 +56,8 @@ The test on input 8 bytes => 8 bytes output can check if there is some "space re
 | __XXH64__ | 8 | 100 Gi | 312.5 | __0__ | `XXH64` is also bijective for `len==8` |
 | mmh64a | 8 | 100 Gi | 312.5 | __0__ | bijective |
 | city64 | 8 | 100 Gi | 312.5 | 278 | not bijective, but an acceptable collision ratio |
-| t1ha2 | 8 | 100 Gi | 312.5 | _607_ | a bit too large, loses ~1bit of distribution |
 | mumv2 | 8 | 100 Gi | 312.5 | _544_ | a bit too large, loses ~1bit of distribution |
+| t1ha2 | 8 | 100 Gi | 312.5 | _607_ | a bit too large, loses ~1bit of distribution |
 | wyhash | 8 | 100 Gi | 312.5 | _652_ | a bit too large, loses ~1bit of distribution |
 | ahash | 8 | 30 Gi | 28.1 | _3841_ | pretty bad, loses ~7bit of distribution |
 
