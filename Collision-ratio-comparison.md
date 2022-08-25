@@ -27,7 +27,7 @@ An input of 256 bytes is presumed to always trigger the "long" mode for hash alg
 | mumv2 | 256 | 100 Gi | 312.5 | _1229_ | a bit too many, loses ~2bits of distribution |
 | fletcher4 | 256 | 1 Gi | 0.0 | _404908304_ | is that a hash ? |
 
-The last part of the table contains hash algorithms with less-than-ideal collision probabilities. `t1ha2`'s distribution is closer to 63-bit, while `mumv2` and `wyhash` are closer to 62-bit. The inefficiency is not "horrible", these algorithms can still be considered "reasonable" for many practical usages. 
+The last part of the table contains hash algorithms with less-than-ideal collision probabilities. `t1ha2`'s distribution is closer to 63-bit, while `mumv2` and `wyhash` are closer to 62-bit. Such level of inefficiency is not "horrible", these algorithms can still be considered "reasonable" for many practical usages. Below that, on the other hand, listed algorithms should not be considered for any scenario.
 
 
 #### Testing 64-bit non-portable hashes : 
