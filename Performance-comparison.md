@@ -98,7 +98,3 @@ Latency tests require the algorithm to complete one hash before starting the nex
 
 #### Latency on small data of random length [1-N]
 ![H_latency_randomS](https://user-images.githubusercontent.com/750081/61976089-aedeab00-af9f-11e9-9239-e5375d6c080f.png)
-
-### Raw Data
-
-__tbd__
