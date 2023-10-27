@@ -1,0 +1,10 @@
+# WRONG: Should declare all details first
+FetchContent_Declare(uses_other ...)
+FetchContent_MakeAvailable(uses_other)
+
+FetchContent_Declare(other ...)    # Will be ignored, uses_other beat us to it
+FetchContent_MakeAvailable(other)  # Would use details declared by uses_other
+# CORRECT: All details declared first, so they will take priority
+FetchContent_Declare(uses_other ...)
+FetchContent_Declare(other ...)
+FetchContent_MakeAvailable(uses_other other)<pre><code></code></pre>
