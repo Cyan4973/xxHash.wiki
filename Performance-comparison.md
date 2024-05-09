@@ -54,7 +54,7 @@ Benchmark system is identical, but compilation flags are now `-O3 -mavx2`.
 
 `CRC32C` can be done in software, but performance becomes drastically slower.
 
-`XXH3` and `XXH128` can also use `AVX512`, but this instruction set is not available on test platform.
+`XXH3` and `XXH128` and `Blake3` can also use `AVX512`, but this instruction set is not available on test platform.
 
 _Note_ : some algorithms are effectively _faster than system's RAM_. Their full speed can only be leveraged when hashing data segments already present in cache.
 
